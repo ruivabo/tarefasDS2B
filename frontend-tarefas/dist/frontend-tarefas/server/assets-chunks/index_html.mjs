@@ -1,0 +1,13 @@
+export default `<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarefas</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<link rel="stylesheet" href="styles.css"></head>
+<body><!--nghm--><script type="text/javascript" id="ng-event-dispatch-contract">(()=>{function p(t,n,r,o,e,i,f,m){return{eventType:t,event:n,targetElement:r,eic:o,timeStamp:e,eia:i,eirp:f,eiack:m}}function u(t){let n=[],r=e=>{n.push(e)};return{c:t,q:n,et:[],etc:[],d:r,h:e=>{r(p(e.type,e,e.target,t,Date.now()))}}}function s(t,n,r){for(let o=0;o<n.length;o++){let e=n[o];(r?t.etc:t.et).push(e),t.c.addEventListener(e,t.h,r)}}function c(t,n,r,o,e=window){let i=u(t);e._ejsas||(e._ejsas={}),e._ejsas[n]=i,s(i,r),s(i,o,!0)}window.__jsaction_bootstrap=c;})();
+</script><script>window.__jsaction_bootstrap(document.body,"ng",["click"],[]);</script>
+<app-root ng-version="20.2.1" ngh="1" ng-server-context="ssg"><app-menu ngh="0"><nav class="navbar navbar-expand-lg navbar-dark bg-dark"><div class="container-fluid"><a href="/" class="navbar-brand">Tarefas App</a><button type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler"><span class="navbar-toggler-icon"></span></button><div id="navbarNav" class="collapse navbar-collapse"><ul class="navbar-nav"><li class="nav-item"><a routerlink="/" routerlinkactive="active" class="nav-link active" href="/" jsaction="click:;">Home</a></li><li class="nav-item"><a routerlink="/tarefas" routerlinkactive="active" class="nav-link" href="/tarefas" jsaction="click:;">Tarefas</a></li></ul></div></div></nav></app-menu><div class="container mt-4"><router-outlet></router-outlet><app-home ngh="0"><div class="text-center"><h1>Bem-vindo ao Tarefas App!</h1><p class="lead">Este é um sistema de cadastro e gerenciamento de tarefas feito com Angular e Node.js.</p><a routerlink="/tarefas" class="btn btn-primary" href="/tarefas" jsaction="click:;">Ir para Tarefas</a></div><a routerlink="/tarefas" href="/tarefas" jsaction="click:;">Ir para Tarefas</a></app-home><!--container--></div></app-root>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-
+ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+<script src="main.js" type="module"></script>
+<script id="ng-state" type="application/json">{"__nghData__":[{},{"c":{"2":[{"i":"c2641820530","r":1}]}}]}</script></body></html>`;
